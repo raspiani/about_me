@@ -64,7 +64,7 @@ window.PORTFOLIO = {
         v: [
           { id: "Indonesia — penutur asli", en: "Indonesian — native" },
           { id: "Sunda — penutur asli", en: "Sundanese — native" },
-          { id: "Inggris — profesional (English Proficiency Test 607, Feb 2026)", en: "English — professional (English Proficiency Test 607, Feb 2026)" },
+          { id: "Inggris — profesional", en: "English — professional" },
           { id: "Arab — dasar", en: "Arabic — basic" },
         ],
       },
