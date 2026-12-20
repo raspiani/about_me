@@ -247,8 +247,8 @@ window.PORTFOLIO = {
           title: { id: "S1 Matematika", en: "B.Sc. in Mathematics" },
           org: "UIN Syarif Hidayatullah Jakarta",
           desc: {
-            id: "Lulusan terbaik program studi Matematika, Fakultas Sains dan Teknologi, IPK 3,65. Aktif di SEMA FST, DEMA FST, dan HIMATIKA FST. Penerima beasiswa PT Angkasa Pura II (2015–2018).",
-            en: "Best graduate of the Mathematics programme, Faculty of Science and Technology, GPA 3.65. Active in SEMA FST, DEMA FST, and HIMATIKA FST. PT Angkasa Pura II scholarship awardee (2015–2018).",
+            id: "Wisudawati terbaik Program Studi Matematika pada Wisuda ke-111 Fakultas Sains dan Teknologi, IPK 3,65. Aktif di SEMA FST, DEMA FST, dan HIMATIKA FST. Penerima beasiswa PT Angkasa Pura II (2015–2018).",
+            en: "Best graduate of the Mathematics programme at the 111th graduation of the Faculty of Science and Technology, GPA 3.65. Active in SEMA FST, DEMA FST, and HIMATIKA FST. PT Angkasa Pura II scholarship awardee (2015–2018).",
           },
         },
       ],
