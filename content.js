@@ -316,6 +316,34 @@ window.PORTFOLIO = {
         },
       ],
     },
+    {
+      group: { id: "Pelatihan (pendidikan nonformal)", en: "Training (non-formal education)" },
+      items: [
+        {
+          period: { id: "Sep — Okt 2020", en: "Sep — Oct 2020" },
+          title: { id: "FGA Data Scientist", en: "FGA Data Scientist" },
+          org: "Digital Talent Scholarship, Kominfo",
+          desc: {
+            id: "Proyek akhir: klasifikasi data kanker.",
+            en: "Final project: cancer data classification.",
+          },
+        },
+        {
+          period: { id: "Mei — Jul 2020", en: "May — Jul 2020" },
+          title: { id: "Online Academy Python (Cisco)", en: "Online Academy Python (Cisco)" },
+          org: "Digital Talent Scholarship, Kominfo",
+          desc: {
+            id: "PCAP Programming Essentials in Python, Cisco Networking Academy.",
+            en: "PCAP Programming Essentials in Python, Cisco Networking Academy.",
+          },
+        },
+        {
+          period: { id: "Jul — Agu 2019", en: "Jul — Aug 2019" },
+          title: { id: "FGA Machine Learning", en: "FGA Machine Learning" },
+          org: "Digital Talent Scholarship, Kominfo",
+        },
+      ],
+    },
   ],
 
   publications: [
