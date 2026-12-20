@@ -37,7 +37,7 @@ window.PORTFOLIO = {
   stats: [
     { value: "6", label: { id: "tahun di Telkom Indonesia", en: "years at Telkom Indonesia" } },
     { value: "3", label: { id: "publikasi ilmiah", en: "research publications" } },
-    { value: "5", label: { id: "penghargaan", en: "awards" } },
+    { value: "6", label: { id: "penghargaan", en: "awards" } },
   ],
 
   about: {
@@ -358,7 +358,7 @@ window.PORTFOLIO = {
       year: "2023",
     },
     {
-      name: { id: "Juara 1 Coderbite — Data Scientist Role", en: "1st place, Coderbite — Data Scientist Role" },
+      name: { id: "Juara 1 Coderbyte — Data Scientist Role", en: "1st place, Coderbyte — Data Scientist Role" },
       issuer: "Chapter Data Science DBT Telkom Indonesia",
       year: "2022",
     },
@@ -369,13 +369,13 @@ window.PORTFOLIO = {
     },
     {
       name: { id: "Best Employee of Diarium — Chapter Data Science", en: "Best Employee of Diarium — Chapter Data Science" },
-      issuer: "DBT Telkom Indonesia",
+      issuer: "Divisi Digital Business & Technology, Telkom Indonesia",
       year: "2021",
     },
     {
-      name: { id: "Penerima beasiswa PT Angkasa Pura II", en: "PT Angkasa Pura II scholarship awardee" },
-      issuer: "PT Angkasa Pura II",
-      year: "2015–2018",
+      name: { id: "Wisudawati Terbaik Program Studi Matematika", en: "Best graduate, Mathematics programme" },
+      issuer: "Fakultas Sains dan Teknologi, UIN Syarif Hidayatullah Jakarta",
+      year: "2019",
     },
     {
       name: { id: "Best Paper — analisis sentimen Commuter Line berbasis data Twitter", en: "Best Paper — sentiment analysis of Indonesian Commuter Line based on Twitter data" },
@@ -384,8 +384,56 @@ window.PORTFOLIO = {
     },
     {
       name: { id: "Pemakalah — Optimal Hot Spot Analysis of Indonesia's Political Opposition Hashtag", en: "Paper presenter — Optimal Hot Spot Analysis of Indonesia's Political Opposition Hashtag" },
-      issuer: "2nd Int. Conf. on Combinatorics, Graph Theory, and Network Topology",
+      issuer: { id: "2nd Int. Conf. on Combinatorics, Graph Theory, and Network Topology, Universitas Jember", en: "2nd Int. Conf. on Combinatorics, Graph Theory, and Network Topology, University of Jember" },
       year: "2018",
+    },
+    {
+      name: { id: "Penerima beasiswa PT Angkasa Pura II", en: "PT Angkasa Pura II scholarship awardee" },
+      issuer: "PT Angkasa Pura II",
+      year: "2015–2018",
+    },
+  ],
+
+  // Kegiatan mengajar, kampus, dan pengabdian; tampil sebagai daftar yang bisa dibuka.
+  activities: [
+    {
+      name: { id: "Pemateri Matematika — Bimbingan Tes ABC KOMFAKA", en: "Mathematics instructor — ABC KOMFAKA entrance test prep" },
+      issuer: "PMII KOMFAKA",
+      year: "2018",
+    },
+    {
+      name: { id: "Delegasi — PYC International Energy Conference 2017", en: "Delegate — PYC International Energy Conference 2017" },
+      issuer: "The Purnomo Yusgiantoro Center",
+      year: "2017",
+    },
+    {
+      name: { id: "Pelaksana Pengabdian kepada Masyarakat (KKN) — Desa Bojongloa, Tangerang", en: "Community service programme (KKN) — Bojongloa village, Tangerang" },
+      issuer: "LP2M UIN Syarif Hidayatullah Jakarta",
+      year: "2017",
+    },
+    {
+      name: { id: "Pemateri Matematika — Bimbingan Tes KMIK Jakarta 2017", en: "Mathematics instructor — KMIK Jakarta entrance test prep 2017" },
+      issuer: "KMIK Jakarta",
+      year: "2017",
+    },
+    {
+      name: { id: "Pengajar Matematika — Bimbingan Tes SPMB Mandiri UIN Jakarta 2017", en: "Mathematics teacher — UIN Jakarta SPMB Mandiri test prep 2017" },
+      issuer: "HIMATIKA UIN Syarif Hidayatullah Jakarta",
+      year: "2017",
+    },
+    {
+      name: { id: "Pemateri Matematika — Bimbingan Tes SPMB Mandiri UIN Jakarta 2017", en: "Mathematics instructor — UIN Jakarta SPMB Mandiri test prep 2017" },
+      issuer: "PMII KOMFAKDA Ciputat",
+      year: "2017",
+    },
+    {
+      name: { id: "Ketua kelompok studi statistika — Departemen Prisma", en: "Leader, statistics study group — Prisma Department" },
+      year: "2017",
+    },
+    {
+      name: { id: "Pemateri — Bimbingan Tes Bersama DEMA UIN Jakarta", en: "Instructor — DEMA UIN Jakarta joint entrance test prep" },
+      issuer: "DEMA UIN Syarif Hidayatullah Jakarta",
+      year: "2015",
     },
   ],
 

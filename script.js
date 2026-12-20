@@ -12,7 +12,8 @@
       experience: "Pengalaman", recognition: "Publikasi & penghargaan", navRecognition: "Publikasi",
       pubs: "Publikasi ilmiah", writing: "Artikel & dashboard", awards: "Penghargaan", contact: "Kontak",
       certs: "Lisensi & sertifikasi", navCerts: "Sertifikasi", navProjects: "Proyek",
-      allTraining: "Lihat {n} proyek pelatihan & kursus", allCerts: "Lihat semua {n} sertifikasi",
+      allTraining: "Lihat {n} proyek pelatihan & kursus",
+      allActivities: "Lihat {n} kegiatan mengajar & kampus", allCerts: "Lihat semua {n} sertifikasi",
       validUntil: "berlaku s.d.", months: ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"],
       backTop: "Kembali ke atas ↑", seeProjects: "Lihat proyek", downloadCv: "Unduh CV",
       view: "Lihat proyek", basedIn: "Berbasis di",
@@ -26,7 +27,8 @@
       experience: "Experience", recognition: "Publications & awards", navRecognition: "Publications",
       pubs: "Research publications", writing: "Articles & dashboards", awards: "Awards", contact: "Contact",
       certs: "Licenses & certifications", navCerts: "Certifications", navProjects: "Projects",
-      allTraining: "See {n} training & course projects", allCerts: "See all {n} certifications",
+      allTraining: "See {n} training & course projects",
+      allActivities: "See {n} teaching & campus activities", allCerts: "See all {n} certifications",
       validUntil: "valid until", months: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
       backTop: "Back to top ↑", seeProjects: "See projects", downloadCv: "Download CV",
       view: "View project", basedIn: "Based in",
@@ -185,6 +187,12 @@
     $("writingHead").hidden = $("writingList").hidden = !(P.writing || []).length;
     $("awardList").innerHTML = rows(P.awards,
       function (c) { return c.name; }, function (c) { return [c.issuer, c.year]; });
+
+    var acts = P.activities || [];
+    $("actList").innerHTML = rows(acts,
+      function (c) { return c.name; }, function (c) { return [c.issuer, c.year]; });
+    $("actAllLabel").textContent = t.allActivities.replace("{n}", acts.length);
+    $("actAll").hidden = !acts.length;
 
     // Lisensi & sertifikasi (data di certifications.js)
     var certs = window.CERTIFICATIONS || [];

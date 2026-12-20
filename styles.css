@@ -262,6 +262,8 @@ h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; }
 .certs a:hover, .certgroup a:hover { color: var(--accent); }
 .ext { font-size: 0.8em; margin-left: 6px; color: var(--muted); }
 .certs--top { border-top: 1px solid var(--ink); }
+.certs--in li:last-child { border-bottom: 0; }
+.certs--in li { font-size: 15px; padding: 12px 0; }
 .certs--top li:first-child { border-top: 0; }
 
 .allcerts { border-bottom: 1px solid var(--line); }
