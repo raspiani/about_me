@@ -15,7 +15,7 @@ window.PORTFOLIO = {
   role: { id: "Data Scientist", en: "Data Scientist" },
   location: { id: "Karawang, Jawa Barat", en: "Karawang, West Java, Indonesia" },
   email: "raspianiyani@gmail.com",
-  available: { id: "Terbuka untuk peluang baru", en: "Open to new opportunities" }, // isi null untuk menyembunyikan
+  available: null, // mis. { id: "Terbuka untuk peluang baru", en: "Open to new opportunities" }
 
   links: [
     { label: "GitHub", url: "https://github.com/Raspiani" },
