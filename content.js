@@ -29,8 +29,8 @@ window.PORTFOLIO = {
       en: "Gaining <em>insights</em> from data, then turning them into products.",
     },
     intro: {
-      id: "Data scientist di Telkom Indonesia sejak 2020. Saya membangun sistem rekomendasi, model prediksi, dan solusi GenAI untuk produk seperti PaDi UMKM, IndiHome, dan IndiBox.",
-      en: "Data scientist at Telkom Indonesia since 2020. I build recommendation systems, predictive models, and GenAI solutions for products such as PaDi UMKM, IndiHome, and IndiBox.",
+      id: "Data scientist di Telkom Indonesia sejak 2020. Saya membangun sistem rekomendasi, model prediksi, dan solusi GenAI untuk produk seperti Katalog Elektronik INAPROC, PaDi UMKM, IndiHome, dan IndiBox.",
+      en: "Data scientist at Telkom Indonesia since 2020. I build recommendation systems, predictive models, and GenAI solutions for products such as the INAPROC Electronic Catalogue, PaDi UMKM, IndiHome, and IndiBox.",
     },
   },
 
