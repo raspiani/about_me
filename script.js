@@ -130,16 +130,29 @@
     }).join("");
 
     // Pengalaman
-    $("timeline").innerHTML = P.experience.map(function (e) {
-      return '<li class="reveal"><span class="timeline__when">' + esc(L(e.period)) + "</span>" +
-        "<div><h3>" + esc(L(e.title)) + ' <span class="org">· ' + esc(L(e.org)) + "</span></h3>" +
-        (e.desc ? "<p>" + esc(L(e.desc)) + "</p>" : "") + "</div></li>";
+    $("timeline").innerHTML = P.experience.map(function (g) {
+      return '<h3 class="sub">' + esc(L(g.group)) + '</h3><ol class="timeline">' +
+        g.items.map(function (e) {
+          return '<li class="reveal"><span class="timeline__when">' + esc(L(e.period)) + "</span>" +
+            "<div><h4>" + esc(L(e.title)) + ' <span class="org">· ' + esc(L(e.org)) + "</span></h4>" +
+            (e.desc ? "<p>" + esc(L(e.desc)) + "</p>" : "") +
+            (e.roles ? '<ul class="roles">' + e.roles.map(function (r) {
+              return "<li><h5>" + esc(L(r.name)) + ' <span class="roles__when">' + esc(L(r.period)) + "</span></h5>" +
+                (r.desc ? "<p>" + esc(L(r.desc)) + "</p>" : "") + "</li>";
+            }).join("") + "</ul>" : "") +
+            "</div></li>";
+        }).join("") + "</ol>";
     }).join("");
 
     // Publikasi & penghargaan
     function rows(items, main, side) {
       return (items || []).map(function (c) {
-        return '<li class="reveal"><span>' + esc(L(main(c))) + '</span><span class="muted">' +
+        var text = esc(L(main(c)));
+        if (c.url) {
+          text = '<a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + text +
+            '<span class="ext" aria-hidden="true">↗</span></a>';
+        }
+        return '<li class="reveal"><span>' + text + '</span><span class="muted">' +
           side(c).filter(Boolean).map(function (x) { return esc(L(x)); }).join(" · ") + "</span></li>";
       }).join("");
     }

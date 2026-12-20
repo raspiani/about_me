@@ -238,12 +238,18 @@ h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; }
 
 /* --- Pengalaman ----------------------------------------------------------- */
 .timeline { border-top: 1px solid var(--ink); }
-.timeline li {
+.timeline > li {
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: 20px;
   padding: 26px 0; border-bottom: 1px solid var(--line);
 }
 .timeline__when { color: var(--muted); padding-top: 5px; }
-.timeline h3 { font-size: 18px; font-weight: 600; }
+.timeline h4 { font-size: 18px; font-weight: 600; }
+.groups > .sub:first-child { margin-top: 0; }
+.groups .timeline { border-top-color: var(--line); }
+.roles { margin-top: 16px; border-left: 1px solid var(--line); padding-left: 18px; display: grid; gap: 14px; }
+.roles h5 { font-size: 16px; font-weight: 600; }
+.roles__when { font: 400 12.5px var(--mono); letter-spacing: 0.02em; color: var(--muted); margin-left: 8px; white-space: nowrap; }
+.roles p { margin-top: 2px; }
 .timeline .org { font-weight: 400; color: var(--muted); }
 .timeline p { color: var(--muted); margin-top: 6px; font-size: 16px; max-width: 58ch; }
 
@@ -322,7 +328,7 @@ h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; }
   .project__idx { padding-top: 0; }
   .project__metric { text-align: left; display: flex; align-items: baseline; gap: 10px; margin-top: 14px; }
   .project__metric span { margin: 0; }
-  .skills > div, .timeline li { grid-template-columns: 1fr; gap: 6px; }
+  .skills > div, .timeline > li { grid-template-columns: 1fr; gap: 6px; }
   .stats div + div { padding-left: 14px; }
   .certs li { grid-template-columns: 1fr; gap: 2px; }
   .certgroup ul { columns: 1; }
