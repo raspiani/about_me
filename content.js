@@ -21,6 +21,7 @@ window.PORTFOLIO = {
     { label: "GitHub", url: "https://github.com/Raspiani" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/raspiani" },
   ],
+  photo: "images/profile.jpg", // kosongkan ("") untuk menyembunyikan foto
   cvUrl: "", // taruh file CV di repo (mis. cv.pdf) lalu isi "cv.pdf"
 
   hero: {
