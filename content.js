@@ -69,7 +69,7 @@ window.PORTFOLIO = {
     },
     {
       group: { id: "Pemodelan", en: "Modelling" },
-      items: ["Machine Learning", "Deep Learning", "NLP", "Recommender Systems", "Time Series", "GenAI"],
+      items: ["Machine Learning", "Deep Learning", "NLP", "Recommender Systems", "Time Series", "GenAI & LLM"],
     },
     {
       group: { id: "Cloud & data", en: "Cloud & data" },
@@ -132,69 +132,126 @@ window.PORTFOLIO = {
     {
       title: { id: "Sistem rekomendasi SISFOLOG TNI AD", en: "SISFOLOG TNI AD recommender system" },
       summary: {
-        id: "Proyek sistem rekomendasi untuk SISFOLOG TNI AD, dikerjakan sebagai Jr. Data Scientist di T-data Indonesia.",
-        en: "A recommender system project for SISFOLOG TNI AD, delivered as a Jr. Data Scientist at T-data Indonesia.",
+        id: "Proyek sistem rekomendasi untuk SISFOLOG TNI AD, dikerjakan sebagai Data Scientist di tau-data Indonesia.",
+        en: "A recommender system project for SISFOLOG TNI AD, delivered as a Data Scientist at tau-data Indonesia.",
       },
       year: "2019",
-      tags: ["RecSys", "T-data Indonesia"],
+      tags: ["RecSys", "tau-data Indonesia"],
     },
   ],
 
+  // Pengalaman dikelompokkan; tiap item boleh punya `roles` (penugasan di dalam
+  // satu perusahaan) dan `desc` opsional.
   experience: [
     {
-      period: { id: "Nov 2020 — Sekarang", en: "Nov 2020 — Present" },
-      title: { id: "Data Scientist", en: "Data Scientist" },
-      org: "Telkom Indonesia",
-      desc: {
-        id: "Membangun sistem rekomendasi, model prediksi dan peramalan, solusi GenAI, serta dashboard pemantauan kinerja bisnis dan fitur; menyajikan insight deskriptif dan diagnostik serta laporan insight bisnis.",
-        en: "Built recommendation systems, predictive and forecasting models, GenAI solutions, and dashboards monitoring business and feature performance; delivered descriptive and diagnostic insights and business insight reports.",
-      },
+      group: { id: "Pekerjaan", en: "Work" },
+      items: [
+        {
+          period: { id: "Nov 2020 — Sekarang", en: "Nov 2020 — Present" },
+          title: { id: "Data Scientist", en: "Data Scientist" },
+          org: "Telkom Indonesia",
+          desc: {
+            id: "Membangun sistem rekomendasi untuk layanan content on demand IndiBox dan UseeTV GO, peramalan deret waktu data jaringan serta prediksi churn pelanggan IndiHome, dan dashboard pemantauan kinerja bisnis dan fitur; menyajikan insight deskriptif dan diagnostik serta laporan insight bisnis.",
+            en: "Built recommendation systems for the IndiBox and UseeTV GO content-on-demand services, time series forecasting of network data and customer churn prediction for IndiHome, and dashboards monitoring business and feature performance; delivered descriptive and diagnostic insights and business insight reports.",
+          },
+          roles: [
+            {
+              period: { id: "Agu 2024 — Sekarang", en: "Aug 2024 — Present" },
+              name: "GovTech Procurement",
+              desc: {
+                id: "Membangun solusi GenAI berbasis LLM untuk kurasi produk pada platform pengadaan pemerintah.",
+                en: "Building an LLM-based GenAI solution for product curation on the government procurement platform.",
+              },
+            },
+            {
+              period: { id: "Jan 2021 — Jul 2024", en: "Jan 2021 — Jul 2024" },
+              name: "PaDi UMKM",
+              desc: {
+                id: "Membangun recommendation engine marketplace dan seller scoring untuk proyek pembiayaan.",
+                en: "Built the marketplace recommendation engine and seller scoring for a financing project.",
+              },
+            },
+          ],
+        },
+        {
+          period: { id: "Jul — Agu 2020", en: "Jul — Aug 2020" },
+          title: { id: "Data Analyst (magang)", en: "Data Analyst Intern" },
+          org: "LatihID",
+        },
+        {
+          period: { id: "Jan — Des 2019", en: "Jan — Dec 2019" },
+          title: { id: "Data Scientist", en: "Data Scientist" },
+          org: "tau-data Indonesia",
+          desc: {
+            id: "Mengerjakan proyek sistem rekomendasi SISFOLOG TNI AD.",
+            en: "Worked on the SISFOLOG TNI AD recommender system project.",
+          },
+        },
+        {
+          period: { id: "Mei — Jun 2019", en: "May — Jun 2019" },
+          title: { id: "Asisten Dosen", en: "Teaching Assistant" },
+          org: "UIN Syarif Hidayatullah Jakarta",
+          desc: {
+            id: "Mendampingi mata kuliah Python Class, Metode Numerik, dan Kapita Selekta dalam Komputasi.",
+            en: "Assisted the Python Class, Numerical Methods, and Selected Topics in Computing courses.",
+          },
+        },
+      ],
     },
     {
-      period: { id: "Jul — Agu 2020", en: "Jul — Aug 2020" },
-      title: { id: "Data Analyst (magang)", en: "Data Analyst Intern" },
-      org: "Latih ID",
+      group: { id: "Magang", en: "Internships" },
+      items: [
+        {
+          period: { id: "Nov — Des 2018", en: "Nov — Dec 2018" },
+          title: { id: "Program magang", en: "Internship programme" },
+          org: "Bank Indonesia",
+          desc: {
+            id: "Divisi Perencanaan, Pemantauan, dan Publikasi Riset (P3R) — Departemen Fungsi Pengelolaan Bantuan dan Kerja Sama Riset.",
+            en: "Research Planning, Monitoring and Publication Division (P3R) — Department of Aid Management and Research Cooperation.",
+          },
+        },
+        {
+          period: { id: "Jun — Agu 2018", en: "Jun — Aug 2018" },
+          title: { id: "Proyek magang", en: "Internship project" },
+          org: "PT Premier Optima Sattiga",
+          desc: {
+            id: "Departemen Artificial Intelligence.",
+            en: "Artificial Intelligence Department.",
+          },
+        },
+        {
+          period: { id: "Feb — Mar 2018", en: "Feb — Mar 2018" },
+          title: { id: "Program magang", en: "Internship programme" },
+          org: "Otoritas Jasa Keuangan (OJK)",
+          desc: {
+            id: "Direktorat Pasar Modal Syariah.",
+            en: "Directorate of Sharia Capital Market.",
+          },
+        },
+        {
+          period: { id: "Jan — Feb 2018", en: "Jan — Feb 2018" },
+          title: { id: "Program magang", en: "Internship programme" },
+          org: "Perum Peruri",
+          desc: {
+            id: "Departemen Akuntansi.",
+            en: "Accounting Department.",
+          },
+        },
+      ],
     },
     {
-      period: { id: "Jan — Des 2019", en: "Jan — Dec 2019" },
-      title: { id: "Jr. Data Scientist", en: "Jr. Data Scientist" },
-      org: "T-data Indonesia",
-      desc: {
-        id: "Proyek sistem rekomendasi SISFOLOG TNI AD.",
-        en: "SISFOLOG TNI AD recommender system project.",
-      },
-    },
-    {
-      period: { id: "Nov — Des 2018", en: "Nov — Dec 2018" },
-      title: { id: "Magang", en: "Intern" },
-      org: "Bank Indonesia",
-      desc: {
-        id: "Divisi Perencanaan, Pemantauan, dan Publikasi Riset — Departemen Pengelolaan Bantuan dan Kerja Sama Riset.",
-        en: "Research Planning, Monitoring and Publication Division — Department of Aid Management and Research Cooperation.",
-      },
-    },
-    {
-      period: { id: "Jun — Agu 2018", en: "Jun — Aug 2018" },
-      title: { id: "Proyek magang", en: "Internship project" },
-      org: { id: "Departemen Artificial Intelligence", en: "Artificial Intelligence Department" },
-    },
-    {
-      period: { id: "Feb — Mar 2018", en: "Feb — Mar 2018" },
-      title: { id: "Magang", en: "Intern" },
-      org: "Otoritas Jasa Keuangan (OJK)",
-      desc: {
-        id: "Direktorat Pasar Modal Syariah.",
-        en: "Directorate of Sharia Capital Market.",
-      },
-    },
-    {
-      period: { id: "Sep 2014 — Nov 2018", en: "Sep 2014 — Nov 2018" },
-      title: { id: "S1 Matematika", en: "B.Sc. in Mathematics" },
-      org: "UIN Syarif Hidayatullah Jakarta",
-      desc: {
-        id: "Lulusan terbaik program studi Matematika, Fakultas Sains dan Teknologi, IPK 3,65. Aktif di SEMA FST, DEMA FST, dan HIMATIKA FST.",
-        en: "Best graduate of the Mathematics programme, Faculty of Science and Technology, GPA 3.65. Active in SEMA FST, DEMA FST, and HIMATIKA FST.",
-      },
+      group: { id: "Pendidikan", en: "Education" },
+      items: [
+        {
+          period: { id: "Sep 2014 — Nov 2018", en: "Sep 2014 — Nov 2018" },
+          title: { id: "S1 Matematika", en: "B.Sc. in Mathematics" },
+          org: "UIN Syarif Hidayatullah Jakarta",
+          desc: {
+            id: "Lulusan terbaik program studi Matematika, Fakultas Sains dan Teknologi, IPK 3,65. Aktif di SEMA FST, DEMA FST, dan HIMATIKA FST. Penerima beasiswa PT Angkasa Pura II (2015–2018).",
+            en: "Best graduate of the Mathematics programme, Faculty of Science and Technology, GPA 3.65. Active in SEMA FST, DEMA FST, and HIMATIKA FST. PT Angkasa Pura II scholarship awardee (2015–2018).",
+          },
+        },
+      ],
     },
   ],
 
@@ -202,6 +259,7 @@ window.PORTFOLIO = {
     {
       title: "The sentiment analysis of Indonesia commuter line using machine learning based on twitter data",
       venue: "Journal of Physics: Conference Series, Vol. 1193",
+      url: "https://iopscience.iop.org/article/10.1088/1742-6596/1193/1/012029",
       year: "2019",
     },
     {
@@ -234,6 +292,11 @@ window.PORTFOLIO = {
       name: { id: "Best Employee of Diarium — Chapter Data Science", en: "Best Employee of Diarium — Chapter Data Science" },
       issuer: "DBT Telkom Indonesia",
       year: "2021",
+    },
+    {
+      name: { id: "Penerima beasiswa PT Angkasa Pura II", en: "PT Angkasa Pura II scholarship awardee" },
+      issuer: "PT Angkasa Pura II",
+      year: "2015–2018",
     },
     {
       name: { id: "Best Paper — analisis sentimen Commuter Line berbasis data Twitter", en: "Best Paper — sentiment analysis of Indonesian Commuter Line based on Twitter data" },
