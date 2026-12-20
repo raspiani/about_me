@@ -345,7 +345,7 @@ window.PORTFOLIO = {
       ],
     },
     {
-      group: { id: "Organisasi", en: "Organisations" },
+      group: { id: "Organisasi & kerelawanan", en: "Organisations & volunteering" },
       items: [
         {
           period: { id: "Mei 2020 — 2021", en: "May 2020 — 2021" },
@@ -354,6 +354,15 @@ window.PORTFOLIO = {
           desc: {
             id: "Mengoordinasikan program yang mendampingi peneliti membangun kultur riset yang baik, dengan luaran berupa ulasan paper atau paper baru.",
             en: "Coordinated a programme that supports researchers in building good research culture, with paper reviews or new papers as its output.",
+          },
+        },
+        {
+          period: { id: "Jul — Agu 2017", en: "Jul — Aug 2017" },
+          title: { id: "Bendahara I (relawan)", en: "Treasurer I (volunteer)" },
+          org: { id: "KKN 13 Balas Budi, UIN Syarif Hidayatullah Jakarta", en: "KKN 13 Balas Budi, UIN Syarif Hidayatullah Jakarta" },
+          desc: {
+            id: "Mengelola dana kegiatan Kuliah Kerja Nyata (pengabdian masyarakat) di Desa Bojongloa, Cisoka, Tangerang.",
+            en: "Managed the funds of a community service programme (KKN) in Bojongloa village, Cisoka, Tangerang.",
           },
         },
         {
@@ -473,11 +482,6 @@ window.PORTFOLIO = {
     {
       name: { id: "Delegasi — PYC International Energy Conference 2017", en: "Delegate — PYC International Energy Conference 2017" },
       issuer: "The Purnomo Yusgiantoro Center",
-      year: "2017",
-    },
-    {
-      name: { id: "Pelaksana Pengabdian kepada Masyarakat (KKN) — Desa Bojongloa, Tangerang", en: "Community service programme (KKN) — Bojongloa village, Tangerang" },
-      issuer: "LP2M UIN Syarif Hidayatullah Jakarta",
       year: "2017",
     },
     {
