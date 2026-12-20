@@ -7,6 +7,7 @@
 
 window.CERTIFICATIONS = [
   {"name": "Generative AI Leader Certification", "issuer": "Google", "date": "2026-09", "expires": "2029-09", "url": "https://www.credly.com/badges/f52dad62-676e-40b7-a0b9-41209d9459bf", "featured": true},
+  {"name": "English Proficiency Test (format TOEFL ITP) — skor 607", "issuer": "Daily Bahasa Inggris", "date": "2026-02", "expires": "2027-02"},
   {"name": "Building an Adaptability Mindset in the Age of AI", "issuer": "LinkedIn", "date": "2024-09", "url": "https://www.linkedin.com/learning/certificates/d1bb05b92780ff48b9514dd945d3e399533d8b092c44727685739b6927ce1152/"},
   {"name": "Data Scientist Professional Certificate", "issuer": "DataCamp", "date": "2022-10", "url": "https://www.datacamp.com/certificate/DS0025194367332", "featured": true},
   {"name": "Introduction to MongoDB", "issuer": "Coursera", "date": "2021-01", "url": "https://www.coursera.org/account/accomplishments/certificate/PCFUCSG9444R"},

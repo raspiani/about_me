@@ -58,7 +58,16 @@ window.PORTFOLIO = {
     facts: [
       { k: { id: "Fokus", en: "Focus" }, v: { id: "RecSys, NLP, GenAI, spatial data science", en: "RecSys, NLP, GenAI, spatial data science" } },
       { k: { id: "Pendidikan", en: "Education" }, v: { id: "S1 Matematika, UIN Syarif Hidayatullah Jakarta", en: "B.Sc. Mathematics, UIN Syarif Hidayatullah Jakarta" } },
-      { k: { id: "Bahasa", en: "Languages" }, v: { id: "Indonesia, Inggris, Arab", en: "Indonesian, English, Arabic" } },
+      {
+        k: { id: "Bahasa", en: "Languages" },
+        // Nilai berupa daftar ditampilkan satu baris per butir.
+        v: [
+          { id: "Indonesia — penutur asli", en: "Indonesian — native" },
+          { id: "Sunda — penutur asli", en: "Sundanese — native" },
+          { id: "Inggris — profesional (English Proficiency Test 607, Feb 2026)", en: "English — professional (English Proficiency Test 607, Feb 2026)" },
+          { id: "Arab — dasar", en: "Arabic — basic" },
+        ],
+      },
     ],
   },
 

@@ -106,7 +106,10 @@
     }).join("");
     $("aboutFacts").innerHTML =
       P.about.facts.map(function (f) {
-        return "<div><dt>" + esc(L(f.k)) + "</dt><dd>" + esc(L(f.v)) + "</dd></div>";
+        var v = Array.isArray(f.v)
+          ? f.v.map(function (x) { return "<span>" + esc(L(x)) + "</span>"; }).join("")
+          : esc(L(f.v));
+        return "<div><dt>" + esc(L(f.k)) + "</dt><dd>" + v + "</dd></div>";
       }).join("") +
       "<div><dt>" + t.basedIn + "</dt><dd>" + esc(L(P.location)) + "</dd></div>";
 
