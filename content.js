@@ -113,10 +113,11 @@ window.PORTFOLIO = {
     {
       title: { id: "GenAI untuk kurasi produk pengadaan", en: "GenAI for procurement product curation" },
       summary: {
-        id: "Membangun solusi GenAI untuk mengurasi produk pada platform pengadaan GovTech.",
-        en: "Built a GenAI solution to curate products on a GovTech procurement platform.",
+        id: "Membangun solusi GenAI untuk mengurasi produk pada Katalog Elektronik INAPROC, platform pengadaan pemerintah.",
+        en: "Built a GenAI solution to curate products on the INAPROC Electronic Catalogue, the government procurement platform.",
       },
-      tags: ["GenAI", "GovTech", "Telkom Indonesia"],
+      tags: ["GenAI", "LLM", "INAPROC", "GovTech Procurement"],
+      url: "https://katalog.inaproc.id/",
     },
     {
       title: { id: "Sistem rekomendasi marketplace & konten", en: "Marketplace & content recommendation systems" },
@@ -222,8 +223,8 @@ window.PORTFOLIO = {
               period: { id: "Agu 2024 — Sekarang", en: "Aug 2024 — Present" },
               name: "GovTech Procurement",
               desc: {
-                id: "Membangun solusi GenAI berbasis LLM untuk kurasi produk pada platform pengadaan pemerintah.",
-                en: "Building an LLM-based GenAI solution for product curation on the government procurement platform.",
+                id: "Membangun solusi GenAI berbasis LLM untuk kurasi produk pada Katalog Elektronik INAPROC.",
+                en: "Building an LLM-based GenAI solution for product curation on the INAPROC Electronic Catalogue.",
               },
             },
             {
