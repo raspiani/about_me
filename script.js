@@ -9,7 +9,8 @@
   var UI = {
     id: {
       about: "Tentang", projects: "Proyek pilihan", skills: "Keahlian",
-      experience: "Pengalaman", certs: "Sertifikasi", contact: "Kontak",
+      experience: "Pengalaman", recognition: "Publikasi & penghargaan", navRecognition: "Publikasi",
+      pubs: "Publikasi", awards: "Penghargaan & sertifikasi", contact: "Kontak",
       backTop: "Kembali ke atas ↑", seeProjects: "Lihat proyek", downloadCv: "Unduh CV",
       view: "Lihat proyek", basedIn: "Berbasis di",
       ribbon: "Isi halaman ini masih contoh — ganti dengan datamu di content.js",
@@ -19,7 +20,8 @@
     },
     en: {
       about: "About", projects: "Selected projects", skills: "Skills",
-      experience: "Experience", certs: "Certifications", contact: "Contact",
+      experience: "Experience", recognition: "Publications & awards", navRecognition: "Publications",
+      pubs: "Publications", awards: "Awards & certifications", contact: "Contact",
       backTop: "Back to top ↑", seeProjects: "See projects", downloadCv: "Download CV",
       view: "View project", basedIn: "Based in",
       ribbon: "This page still holds sample content — replace it with yours in content.js",
@@ -62,18 +64,22 @@
     ribbon.textContent = t.ribbon;
 
     $("brand").textContent = P.name;
-    $("navLinks").innerHTML = ["about", "projects", "skills", "experience", "contact"]
-      .map(function (k) { return '<a href="#' + k + '">' + t[k] + "</a>"; }).join("");
+    $("navLinks").innerHTML = ["about", "projects", "skills", "experience", "recognition", "contact"]
+      .map(function (k) {
+        return '<a href="#' + k + '">' + (k === "recognition" ? t.navRecognition : t[k]) + "</a>";
+      }).join("");
 
     // Hero
     $("heroEyebrow").innerHTML =
-      '<span class="dot"></span>' + esc(L(P.available)) +
-      '<span class="sep">/</span>' + esc(L(P.role));
+      '<span class="dot"></span>' +
+      [P.available, P.role, P.location].filter(Boolean).map(function (x) { return esc(L(x)); })
+        .join('<span class="sep">/</span>');
     $("heroHeadline").innerHTML = L(P.hero.headline); // boleh berisi <em>
     $("heroIntro").textContent = L(P.hero.intro);
     $("heroCta").innerHTML =
       '<a class="btn btn--solid" href="#projects">' + t.seeProjects + "</a>" +
-      '<a class="btn" href="' + esc(P.cvUrl) + '"' + ext(P.cvUrl) + ">" + t.downloadCv + "</a>";
+      (P.cvUrl ? '<a class="btn" href="' + esc(P.cvUrl) + '"' + ext(P.cvUrl) + ">" + t.downloadCv + "</a>" : "") +
+      '<a class="btn" href="#contact">' + t.contact + "</a>";
     $("stats").innerHTML = P.stats.map(function (s) {
       return "<div><dt>" + esc(L(s.label)) + "</dt><dd>" + esc(s.value) + "</dd></div>";
     }).join("");
@@ -92,17 +98,23 @@
 
     // Proyek
     $("projectList").innerHTML = P.projects.map(function (p, i) {
-      return '<li class="project reveal">' +
+      var title = esc(L(p.title));
+      var head = p.url
+        ? '<a href="' + esc(p.url) + '"' + ext(p.url) + ' aria-label="' + t.view + ": " + title + '">' +
+            title + '<span class="arrow" aria-hidden="true">↗</span></a>'
+        : title;
+      return '<li class="project reveal' + (p.metric ? "" : " project--plain") + '">' +
         '<span class="project__idx">' + String(i + 1).padStart(2, "0") + "</span>" +
         '<div class="project__main">' +
-          "<h3><a href=\"" + esc(p.url) + '"' + ext(p.url) + ' aria-label="' + t.view + ": " + esc(L(p.title)) + '">' +
-            esc(L(p.title)) + '<span class="arrow" aria-hidden="true">↗</span></a></h3>' +
+          "<h3>" + head + "</h3>" +
           "<p>" + esc(L(p.summary)) + "</p>" +
           '<ul class="tags">' + p.tags.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") +
-            "<li class=\"tags__year\">" + esc(p.year) + "</li></ul>" +
+            (p.year ? '<li class="tags__year">' + esc(p.year) + "</li>" : "") + "</ul>" +
         "</div>" +
-        '<div class="project__metric"><strong>' + esc(L(p.metric.value)) + "</strong><span>" +
-          esc(L(p.metric.label)) + "</span></div>" +
+        (p.metric
+          ? '<div class="project__metric"><strong>' + esc(L(p.metric.value)) + "</strong><span>" +
+              esc(L(p.metric.label)) + "</span></div>"
+          : "") +
       "</li>";
     }).join("");
 
@@ -116,13 +128,21 @@
     // Pengalaman
     $("timeline").innerHTML = P.experience.map(function (e) {
       return '<li class="reveal"><span class="timeline__when">' + esc(L(e.period)) + "</span>" +
-        "<div><h3>" + esc(L(e.title)) + ' <span class="org">· ' + esc(e.org) + "</span></h3>" +
-        "<p>" + esc(L(e.desc)) + "</p></div></li>";
+        "<div><h3>" + esc(L(e.title)) + ' <span class="org">· ' + esc(L(e.org)) + "</span></h3>" +
+        (e.desc ? "<p>" + esc(L(e.desc)) + "</p>" : "") + "</div></li>";
     }).join("");
-    $("certList").innerHTML = P.certifications.map(function (c) {
-      return "<li><span>" + esc(c.name) + '</span><span class="muted">' +
-        esc(c.issuer) + " · " + esc(c.year) + "</span></li>";
-    }).join("");
+
+    // Publikasi & penghargaan
+    function rows(items, main, side) {
+      return (items || []).map(function (c) {
+        return '<li class="reveal"><span>' + esc(L(main(c))) + '</span><span class="muted">' +
+          side(c).filter(Boolean).map(function (x) { return esc(L(x)); }).join(" · ") + "</span></li>";
+      }).join("");
+    }
+    $("pubList").innerHTML = rows(P.publications,
+      function (c) { return c.title; }, function (c) { return [c.venue, c.year]; });
+    $("awardList").innerHTML = rows(P.awards,
+      function (c) { return c.name; }, function (c) { return [c.issuer, c.year]; });
 
     // Kontak
     $("contactHeadline").textContent = L(P.contact.headline);

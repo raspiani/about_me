@@ -8,7 +8,7 @@ Semua isi pribadi ada di **`content.js`** — nama, peran, proyek, keahlian, pen
 
 1. Buka `content.js` dan ganti contoh dengan datamu. Teks dua bahasa ditulis sebagai `{ id: "...", en: "..." }`.
 2. Taruh file CV di repo (mis. `cv.pdf`) lalu isi `cvUrl: "cv.pdf"`.
-3. Setelah semua contoh diganti, ubah `isPlaceholder: true` menjadi `false` agar pita "contoh" di atas halaman hilang.
+3. Bagian opsional (`available`, `cvUrl`, serta `url`, `year`, `metric` pada proyek) boleh dikosongkan; halaman menyembunyikannya.
 
 ## Cara mengganti tampilan
 

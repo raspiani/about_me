@@ -208,6 +208,7 @@ h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; }
   border-bottom: 1px solid var(--line);
   position: relative;
 }
+.project--plain { grid-template-columns: 44px minmax(0, 1fr); }
 .project__idx { color: var(--muted); padding-top: 9px; }
 .project h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(25px, 2.6vw, 32px); line-height: 1.15; }
 .project h3 a::after { content: ""; position: absolute; inset: 0; } /* seluruh baris bisa diklik */
@@ -247,9 +248,10 @@ h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; }
 .timeline p { color: var(--muted); margin-top: 6px; font-size: 16px; max-width: 58ch; }
 
 .sub { font: 500 12.5px var(--mono); letter-spacing: 0.02em; color: var(--accent); margin: 48px 0 12px; }
-.certs li { display: flex; justify-content: space-between; gap: 20px; padding: 14px 0; border-top: 1px solid var(--line); font-size: 16px; }
+.sub--first { margin-top: 0; }
+.certs li { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px; padding: 16px 0; border-top: 1px solid var(--line); font-size: 16px; line-height: 1.45; }
 .certs li:last-child { border-bottom: 1px solid var(--line); }
-.muted { color: var(--muted); white-space: nowrap; font-size: 14.5px; }
+.muted { color: var(--muted); font-size: 14.5px; text-align: right; }
 
 /* --- Kontak --------------------------------------------------------------- */
 .contact {
@@ -281,8 +283,11 @@ h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; }
 .footer a:hover { color: var(--ink); }
 
 /* --- Responsif ------------------------------------------------------------ */
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .nav__links { display: none; }
+}
+
+@media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; }
   .hero__fig { margin-top: 48px; max-width: 520px; }
   .section { grid-template-columns: 1fr; }
@@ -298,7 +303,8 @@ h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; }
   .project__metric span { margin: 0; }
   .skills > div, .timeline li { grid-template-columns: 1fr; gap: 6px; }
   .stats div + div { padding-left: 14px; }
-  .certs li { flex-direction: column; gap: 2px; }
+  .certs li { grid-template-columns: 1fr; gap: 2px; }
+  .muted { text-align: left; }
   .arrow { display: none; }
 }
 
