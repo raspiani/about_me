@@ -29,8 +29,8 @@ window.PORTFOLIO = {
       en: "Gaining <em>insights</em> from data, then turning them into products.",
     },
     intro: {
-      id: "Data scientist di Telkom Indonesia sejak 2020. Saya membangun sistem rekomendasi, model prediksi, dan solusi GenAI untuk produk seperti PaDi UMKM, IndiHome, dan IndiBox.",
-      en: "Data scientist at Telkom Indonesia since 2020. I build recommendation systems, predictive models, and GenAI solutions for products such as PaDi UMKM, IndiHome, and IndiBox.",
+      id: "Data scientist di Telkom Indonesia sejak 2020. Saya membangun sistem rekomendasi, model prediksi, dan solusi GenAI untuk produk seperti Katalog Elektronik INAPROC, PaDi UMKM, IndiHome, dan IndiBox.",
+      en: "Data scientist at Telkom Indonesia since 2020. I build recommendation systems, predictive models, and GenAI solutions for products such as the INAPROC Electronic Catalogue, PaDi UMKM, IndiHome, and IndiBox.",
     },
   },
 
@@ -58,7 +58,7 @@ window.PORTFOLIO = {
     facts: [
       { k: { id: "Fokus", en: "Focus" }, v: { id: "RecSys, NLP, GenAI, spatial data science", en: "RecSys, NLP, GenAI, spatial data science" } },
       { k: { id: "Pendidikan", en: "Education" }, v: { id: "S1 Matematika, UIN Syarif Hidayatullah Jakarta", en: "B.Sc. Mathematics, UIN Syarif Hidayatullah Jakarta" } },
-      { k: { id: "Bahasa", en: "Languages" }, v: { id: "Indonesia, Inggris, Arab", en: "Indonesian, English, Arabic" } },
+      { k: { id: "Bahasa", en: "Languages" }, v: { id: "Indonesia, Sunda, Inggris, Arab", en: "Indonesian, Sundanese, English, Arabic" } },
     ],
   },
 
@@ -113,10 +113,11 @@ window.PORTFOLIO = {
     {
       title: { id: "GenAI untuk kurasi produk pengadaan", en: "GenAI for procurement product curation" },
       summary: {
-        id: "Membangun solusi GenAI untuk mengurasi produk pada platform pengadaan GovTech.",
-        en: "Built a GenAI solution to curate products on a GovTech procurement platform.",
+        id: "Membangun solusi GenAI untuk mengurasi produk pada Katalog Elektronik INAPROC, platform pengadaan pemerintah.",
+        en: "Built a GenAI solution to curate products on the INAPROC Electronic Catalogue, the government procurement platform.",
       },
-      tags: ["GenAI", "GovTech", "Telkom Indonesia"],
+      tags: ["GenAI", "LLM", "INAPROC", "GovTech Procurement"],
+      url: "https://katalog.inaproc.id/",
     },
     {
       title: { id: "Sistem rekomendasi marketplace & konten", en: "Marketplace & content recommendation systems" },
@@ -222,8 +223,8 @@ window.PORTFOLIO = {
               period: { id: "Agu 2024 — Sekarang", en: "Aug 2024 — Present" },
               name: "GovTech Procurement",
               desc: {
-                id: "Membangun solusi GenAI berbasis LLM untuk kurasi produk pada platform pengadaan pemerintah.",
-                en: "Building an LLM-based GenAI solution for product curation on the government procurement platform.",
+                id: "Membangun solusi GenAI berbasis LLM untuk kurasi produk pada Katalog Elektronik INAPROC.",
+                en: "Building an LLM-based GenAI solution for product curation on the INAPROC Electronic Catalogue.",
               },
             },
             {
