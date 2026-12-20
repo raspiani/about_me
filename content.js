@@ -310,8 +310,8 @@ window.PORTFOLIO = {
           title: { id: "S1 Matematika", en: "B.Sc. in Mathematics" },
           org: "UIN Syarif Hidayatullah Jakarta",
           desc: {
-            id: "Wisudawati terbaik Program Studi Matematika pada Wisuda ke-111 Fakultas Sains dan Teknologi, IPK 3,65. Aktif di SEMA FST, DEMA FST, dan HIMATIKA FST. Penerima beasiswa PT Angkasa Pura II (2015–2018).",
-            en: "Best graduate of the Mathematics programme at the 111th graduation of the Faculty of Science and Technology, GPA 3.65. Active in SEMA FST, DEMA FST, and HIMATIKA FST. PT Angkasa Pura II scholarship awardee (2015–2018).",
+            id: "Wisudawati terbaik Program Studi Matematika pada Wisuda ke-111 Fakultas Sains dan Teknologi, IPK 3,65. Penerima beasiswa PT Angkasa Pura II (2015–2018).",
+            en: "Best graduate of the Mathematics programme at the 111th graduation of the Faculty of Science and Technology, GPA 3.65. PT Angkasa Pura II scholarship awardee (2015–2018).",
           },
         },
       ],
@@ -341,6 +341,47 @@ window.PORTFOLIO = {
           period: { id: "Jul — Agu 2019", en: "Jul — Aug 2019" },
           title: { id: "FGA Machine Learning", en: "FGA Machine Learning" },
           org: "Digital Talent Scholarship, Kominfo",
+        },
+      ],
+    },
+    {
+      group: { id: "Organisasi", en: "Organisations" },
+      items: [
+        {
+          period: { id: "Mei 2020 — 2021", en: "May 2020 — 2021" },
+          title: { id: "PIC Reproducibility Session", en: "PIC, Reproducibility Session" },
+          org: "Data Science Indonesia",
+          desc: {
+            id: "Mengoordinasikan program yang mendampingi peneliti membangun kultur riset yang baik, dengan luaran berupa ulasan paper atau paper baru.",
+            en: "Coordinated a programme that supports researchers in building good research culture, with paper reviews or new papers as its output.",
+          },
+        },
+        {
+          period: { id: "Feb 2016 — Feb 2017", en: "Feb 2016 — Feb 2017" },
+          title: { id: "Kepala Divisi Internal", en: "Head of Internal Division" },
+          org: { id: "HIMATIKA FST, UIN Syarif Hidayatullah Jakarta", en: "HIMATIKA FST, UIN Syarif Hidayatullah Jakarta" },
+          desc: {
+            id: "Himpunan mahasiswa Matematika Fakultas Sains dan Teknologi.",
+            en: "Mathematics student association of the Faculty of Science and Technology.",
+          },
+        },
+        {
+          period: { id: "Feb 2016 — Feb 2017", en: "Feb 2016 — Feb 2017" },
+          title: { id: "Anggota Komisi Aspirasi", en: "Member, Aspirations Commission" },
+          org: { id: "SEMA FST, UIN Syarif Hidayatullah Jakarta", en: "SEMA FST, UIN Syarif Hidayatullah Jakarta" },
+          desc: {
+            id: "Lembaga legislatif mahasiswa tingkat fakultas.",
+            en: "Faculty-level student legislative body.",
+          },
+        },
+        {
+          period: "",
+          title: { id: "Anggota", en: "Member" },
+          org: { id: "DEMA FST, UIN Syarif Hidayatullah Jakarta", en: "DEMA FST, UIN Syarif Hidayatullah Jakarta" },
+          desc: {
+            id: "Lembaga eksekutif mahasiswa tingkat fakultas.",
+            en: "Faculty-level student executive body.",
+          },
         },
       ],
     },
