@@ -320,19 +320,35 @@ window.PORTFOLIO = {
 
   publications: [
     {
-      title: "The sentiment analysis of Indonesia commuter line using machine learning based on twitter data",
-      venue: "Journal of Physics: Conference Series, Vol. 1193",
-      url: "https://iopscience.iop.org/article/10.1088/1742-6596/1193/1/012029",
-      year: "2019",
+      title: "Detecting Hot Spots Using GIS Analysis: Case Study of Indonesia's Political Opposition Hashtag",
+      venue: "9th International Conference on Cyber and IT Service Management (CITSM), IEEE",
+      year: "2021",
+      url: "https://ieeexplore.ieee.org/abstract/document/9588911",
     },
     {
       title: "Otoritas Fatwa di Indonesia: Variasi Respons Pengguna Twitter terhadap Fatwa MUI tentang Haram Golput pada Pemilu",
+      venue: "JISPO: Jurnal Ilmu Sosial dan Ilmu Politik",
       year: "2021",
+      url: "https://journal.uinsgd.ac.id/index.php/jispo/article/view/13879",
     },
     {
-      title: "Detecting Hot Spots Using GIS Analysis: Case Study of Indonesia's Political Opposition Hashtag",
-      year: "2021",
+      title: "The Sentiment Analysis of Indonesia Commuter Line using Machine Learning based on Twitter Data",
+      venue: "Journal of Physics: Conference Series, Vol. 1193 (IC2IE)",
+      year: "2019",
+      url: "https://iopscience.iop.org/article/10.1088/1742-6596/1193/1/012029",
     },
+  ],
+
+  // Artikel dan dashboard publik. `date` berformat "TTTT-BB".
+  writing: [
+    { title: "Dashboard Kasus COVID-19 Jawa Barat", venue: "Tableau Public", date: "2020-08", url: "https://public.tableau.com/profile/raspiani#!/vizhome/JDS_P2/Dashboard2" },
+    { title: "Dashboard Kasus Prevalensi Stunting Jawa Barat", venue: "Tableau Public", date: "2020-08", url: "https://public.tableau.com/profile/raspiani#!/vizhome/JDS_P1/Dashboard1" },
+    { title: "Social Network Analysis — Rapid Test", venue: "Medium", date: "2020-07", url: "https://medium.com/@raspiani_/social-network-analysis-rapid-test-8f9b9be7161b" },
+    { title: "Pengenalan Google Analytics", venue: "Medium", date: "2020-07", url: "https://medium.com/@raspiani_/pengenalan-google-analytics-92e8e2bf1aa9" },
+    { title: "Cara Mengumpulkan Data", venue: "Medium", date: "2020-05", url: "https://medium.com/@raspiani_/cara-mengumpulkan-data-95eea1911bbe" },
+    { title: "Sensus X Sampel", venue: "Medium", date: "2020-05", url: "https://medium.com/@raspiani_/sensus-x-sampel-cf6282cafe60" },
+    { title: "Apa itu Data?", venue: "Medium", date: "2020-05", url: "https://medium.com/@raspiani_/apa-itu-data-1874a37c6a5b" },
+    { title: "Dash Plotly: Web Application Development Framework", venue: "Medium", date: "2020-02", url: "https://medium.com/@raspiani_/tutorial-dash-plotly-de0c068c86ee" },
   ],
 
   awards: [

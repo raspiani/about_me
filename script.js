@@ -10,7 +10,7 @@
     id: {
       about: "Tentang", projects: "Proyek pilihan", skills: "Keahlian",
       experience: "Pengalaman", recognition: "Publikasi & penghargaan", navRecognition: "Publikasi",
-      pubs: "Publikasi", awards: "Penghargaan", contact: "Kontak",
+      pubs: "Publikasi ilmiah", writing: "Artikel & dashboard", awards: "Penghargaan", contact: "Kontak",
       certs: "Lisensi & sertifikasi", navCerts: "Sertifikasi", navProjects: "Proyek",
       allTraining: "Lihat {n} proyek pelatihan & kursus", allCerts: "Lihat semua {n} sertifikasi",
       validUntil: "berlaku s.d.", months: ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"],
@@ -24,7 +24,7 @@
     en: {
       about: "About", projects: "Selected projects", skills: "Skills",
       experience: "Experience", recognition: "Publications & awards", navRecognition: "Publications",
-      pubs: "Publications", awards: "Awards", contact: "Contact",
+      pubs: "Research publications", writing: "Articles & dashboards", awards: "Awards", contact: "Contact",
       certs: "Licenses & certifications", navCerts: "Certifications", navProjects: "Projects",
       allTraining: "See {n} training & course projects", allCerts: "See all {n} certifications",
       validUntil: "valid until", months: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
@@ -180,6 +180,9 @@
     }
     $("pubList").innerHTML = rows(P.publications,
       function (c) { return c.title; }, function (c) { return [c.venue, c.year]; });
+    $("writingList").innerHTML = rows(P.writing,
+      function (c) { return c.title; }, function (c) { return [c.venue, when(c.date)]; });
+    $("writingHead").hidden = $("writingList").hidden = !(P.writing || []).length;
     $("awardList").innerHTML = rows(P.awards,
       function (c) { return c.name; }, function (c) { return [c.issuer, c.year]; });
 
