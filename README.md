@@ -22,6 +22,7 @@ Semua isi pribadi ada di **`content.js`** — nama, peran, proyek, keahlian, pen
 | `index.html` | Kerangka halaman |
 | `styles.css` | Tampilan |
 | `content.js` | Isi portofolio (yang kamu edit) |
+| `certifications.js` | Daftar lisensi & sertifikasi; `featured: true` untuk yang ditampilkan di daftar utama |
 | `script.js` | Menampilkan isi, ganti bahasa, ganti tema |
 
 ## Melihat di komputer sendiri
