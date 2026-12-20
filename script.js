@@ -125,7 +125,7 @@
     // Keahlian
     $("skillList").innerHTML = P.skills.map(function (s) {
       return '<div class="reveal"><dt>' + esc(L(s.group)) + "</dt><dd>" +
-        s.items.map(function (x) { return "<span>" + esc(x) + "</span>"; }).join("") +
+        s.items.map(function (x) { return "<span>" + esc(L(x)) + "</span>"; }).join("") +
         "</dd></div>";
     }).join("");
 

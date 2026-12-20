@@ -64,24 +64,45 @@ window.PORTFOLIO = {
 
   skills: [
     {
-      group: { id: "Bahasa & pipeline", en: "Languages & pipelines" },
-      items: ["Python", "SQL", "Airflow"],
+      group: { id: "Pemrograman", en: "Programming" },
+      items: ["Python", "SQL", "R", "Git"],
     },
     {
-      group: { id: "Pemodelan", en: "Modelling" },
-      items: ["Machine Learning", "Deep Learning", "NLP", "Recommender Systems", "Time Series", "GenAI & LLM"],
+      group: { id: "Machine learning", en: "Machine learning" },
+      items: ["Machine Learning", "Deep Learning", "Recommender Systems", "Time Series Forecasting", "Computer Vision", "TensorFlow", "PyTorch"],
     },
     {
-      group: { id: "Cloud & data", en: "Cloud & data" },
-      items: ["Google Cloud Platform", "BigQuery", "Cloud Storage", "Google Analytics"],
+      group: { id: "NLP & GenAI", en: "NLP & GenAI" },
+      items: ["Natural Language Processing", "Large Language Models (LLM)", "Generative AI", "Google Gemini", "Sentiment Analysis", "Text Mining", "Topic Modeling", "NLTK"],
     },
     {
-      group: { id: "Visualisasi & laporan", en: "Visualization & reporting" },
-      items: ["Looker", "Redash", "Tableau"],
+      group: { id: "Cloud & data engineering", en: "Cloud & data engineering" },
+      items: ["Google Cloud Platform", "BigQuery", "Vertex AI", "Cloud Run Functions", "Cloud Storage", "Airflow", "ETL"],
     },
     {
-      group: { id: "Kolaborasi", en: "Collaboration" },
-      items: ["Jira", "Confluence", "Microsoft Office"],
+      group: { id: "Analisis & statistika", en: "Analysis & statistics" },
+      items: [
+        { id: "Analisis statistik", en: "Statistical Analysis" },
+        "Exploratory Data Analysis",
+        "Data Modeling",
+        "Spatial Data Science",
+        "Big Data Analytics",
+      ],
+    },
+    {
+      group: { id: "Visualisasi & BI", en: "Visualization & BI" },
+      items: ["Looker", "Metabase", "Apache Superset", "Power BI", "Tableau", "Redash", "Google Analytics"],
+    },
+    {
+      group: { id: "Bisnis & kolaborasi", en: "Business & collaboration" },
+      items: [
+        { id: "Analisis bisnis", en: "Business Analysis" },
+        { id: "Manajemen stakeholder", en: "Stakeholder Management" },
+        { id: "Data governance", en: "Data Governance" },
+        { id: "Dokumentasi teknis", en: "Technical Documentation" },
+        "Jira",
+        "Confluence",
+      ],
     },
   ],
 
