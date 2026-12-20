@@ -161,6 +161,48 @@ window.PORTFOLIO = {
     },
   ],
 
+  // Proyek dari pelatihan dan kursus; tampil sebagai daftar yang bisa dibuka
+  // di bawah proyek pilihan. `date` berformat "TTTT-BB"; `note` opsional.
+  trainingProjects: [
+    {
+      group: { id: "Digital Talent Scholarship — Data Scientist 2020", en: "Digital Talent Scholarship — Data Scientist 2020" },
+      items: [
+        { name: { id: "Klasifikasi Data Kanker", en: "Cancer Data Classification" }, date: "2020-10", note: { id: "proyek akhir", en: "final project" } },
+        { name: "Get Insight from Restaurant Data", date: "2020-10" },
+        { name: "Get Insight from McDonald's Dataset", date: "2020-10", note: { id: "challenge 1", en: "challenge 1" } },
+      ],
+    },
+    {
+      group: { id: "Digital Talent Scholarship — Python Cisco 2020", en: "Digital Talent Scholarship — Python Cisco 2020" },
+      items: [
+        { name: "List and Dictionary", date: "2020-06", note: { id: "nilai 100/100", en: "score 100/100" } },
+        { name: "Monte Carlo", date: "2020-06", note: { id: "nilai 100/100", en: "score 100/100" } },
+        { name: { id: "Kriptografi", en: "Cryptography" }, date: "2020-06", note: { id: "nilai 100/100", en: "score 100/100" } },
+      ],
+    },
+    {
+      group: { id: "DataCamp — guided projects", en: "DataCamp — guided projects" },
+      items: [
+        { name: "Book Recommendations from Charles Darwin", date: "2020-05" },
+        { name: "Real-time Insights from Social Media Data", date: "2020-05" },
+        { name: "The Hottest Topics in Machine Learning", date: "2020-05" },
+        { name: "Mobile Games A/B Testing with Cookie Cats", date: "2020-05" },
+        { name: "Give Life: Predict Blood Donations", date: "2020-05" },
+        { name: "Name Game: Gender Prediction using Sound", date: "2020-05" },
+        { name: "Generating Keywords for Google Ads", date: "2020-05" },
+        { name: "Comparing Cosmetics by Ingredients", date: "2020-05" },
+        { name: "Predicting Credit Card Approvals", date: "2020-03" },
+        { name: "Exploring the Bitcoin Cryptocurrency Market", date: "2020-03" },
+        { name: "The GitHub History of the Scala Language", date: "2020-03" },
+        { name: "The Android App Market on Google Play", date: "2020-03" },
+        { name: "A Visual History of Nobel Prize Winners", date: "2020-03" },
+        { name: "Dr. Semmelweis and the Discovery of Handwashing", date: "2020-03" },
+        { name: "Exploring 67 Years of LEGO", date: "2020-03" },
+        { name: "TV, Halftime Shows, and the Big Game", date: "2020-03" },
+      ],
+    },
+  ],
+
   // Pengalaman dikelompokkan; tiap item boleh punya `roles` (penugasan di dalam
   // satu perusahaan) dan `desc` opsional.
   experience: [

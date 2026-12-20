@@ -11,7 +11,8 @@
       about: "Tentang", projects: "Proyek pilihan", skills: "Keahlian",
       experience: "Pengalaman", recognition: "Publikasi & penghargaan", navRecognition: "Publikasi",
       pubs: "Publikasi", awards: "Penghargaan", contact: "Kontak",
-      certs: "Lisensi & sertifikasi", navCerts: "Sertifikasi", allCerts: "Lihat semua {n} sertifikasi",
+      certs: "Lisensi & sertifikasi", navCerts: "Sertifikasi", navProjects: "Proyek",
+      allTraining: "Lihat {n} proyek pelatihan & kursus", allCerts: "Lihat semua {n} sertifikasi",
       validUntil: "berlaku s.d.", months: ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"],
       backTop: "Kembali ke atas ↑", seeProjects: "Lihat proyek", downloadCv: "Unduh CV",
       view: "Lihat proyek", basedIn: "Berbasis di",
@@ -24,7 +25,8 @@
       about: "About", projects: "Selected projects", skills: "Skills",
       experience: "Experience", recognition: "Publications & awards", navRecognition: "Publications",
       pubs: "Publications", awards: "Awards", contact: "Contact",
-      certs: "Licenses & certifications", navCerts: "Certifications", allCerts: "See all {n} certifications",
+      certs: "Licenses & certifications", navCerts: "Certifications", navProjects: "Projects",
+      allTraining: "See {n} training & course projects", allCerts: "See all {n} certifications",
       validUntil: "valid until", months: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
       backTop: "Back to top ↑", seeProjects: "See projects", downloadCv: "Download CV",
       view: "View project", basedIn: "Based in",
@@ -56,6 +58,12 @@
     root.lang = lang;
     document.title = P.name + " — " + L(P.role);
 
+    function when(d) {
+      if (!d) return "";
+      var p = d.split("-");
+      return p[1] ? t.months[+p[1] - 1] + " " + p[0] : p[0];
+    }
+
     document.querySelectorAll("[data-t]").forEach(function (el) {
       el.textContent = t[el.dataset.t];
     });
@@ -70,7 +78,7 @@
     $("brand").textContent = P.name;
     $("navLinks").innerHTML = ["about", "projects", "skills", "experience", "recognition", "certs", "contact"]
       .map(function (k) {
-        return '<a href="#' + k + '">' + ({ recognition: t.navRecognition, certs: t.navCerts }[k] || t[k]) + "</a>";
+        return '<a href="#' + k + '">' + ({ projects: t.navProjects, recognition: t.navRecognition, certs: t.navCerts }[k] || t[k]) + "</a>";
       }).join("");
 
     // Hero
@@ -122,6 +130,20 @@
       "</li>";
     }).join("");
 
+    // Proyek pelatihan & kursus
+    var training = P.trainingProjects || [], nTrain = 0;
+    $("trainGroups").innerHTML = training.map(function (g) {
+      nTrain += g.items.length;
+      return '<div class="certgroup"><h3>' + esc(L(g.group)) + ' <span class="count">' + g.items.length + "</span></h3><ul>" +
+        g.items.map(function (p) {
+          return "<li><span>" + esc(L(p.name)) +
+            (p.note ? ' <span class="note">' + esc(L(p.note)) + "</span>" : "") +
+            '</span><span class="muted">' + when(p.date) + "</span></li>";
+        }).join("") + "</ul></div>";
+    }).join("");
+    $("trainAllLabel").textContent = t.allTraining.replace("{n}", nTrain);
+    $("trainAll").hidden = !nTrain;
+
     // Keahlian
     $("skillList").innerHTML = P.skills.map(function (s) {
       return '<div class="reveal"><dt>' + esc(L(s.group)) + "</dt><dd>" +
@@ -163,11 +185,6 @@
 
     // Lisensi & sertifikasi (data di certifications.js)
     var certs = window.CERTIFICATIONS || [];
-    function when(d) {
-      if (!d) return "";
-      var p = d.split("-");
-      return p[1] ? t.months[+p[1] - 1] + " " + p[0] : p[0];
-    }
     function certName(c) {
       return c.url
         ? '<a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.name) +
