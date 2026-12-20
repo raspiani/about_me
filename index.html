@@ -1,18 +1,115 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="id">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-  <title>my-first-website</title>
-  <LINK href="styles.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofolio</title>
+  <meta name="description" content="Portofolio Data Scientist & AI Engineer.">
+  <script>
+    // Terapkan tema & bahasa sebelum halaman digambar supaya tidak berkedip.
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-<img src="https://octodex.github.com/images/daftpunktocat-thomas.gif" id="octocat" alt="octocat-gif" />
+  <div class="ribbon" id="ribbon" hidden></div>
 
-<!-- Change this code here by copy and pasting your template on line 15 -->
-<p>Welcome to your first GitHub Pages website!</p>
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__brand" href="#top" id="brand"></a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary"></nav>
+      <div class="nav__tools">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="id">ID</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="theme" id="themeBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero__text">
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 id="heroHeadline"></h1>
+        <p class="lede" id="heroIntro"></p>
+        <div class="hero__cta" id="heroCta"></div>
+      </div>
+      <figure class="hero__fig" aria-hidden="true">
+        <svg id="chart" viewBox="0 0 440 320" role="presentation"></svg>
+        <figcaption id="chartCaption"></figcaption>
+      </figure>
+      <dl class="stats" id="stats"></dl>
+    </section>
+
+    <section class="section wrap" id="about">
+      <header class="section__head"><span class="num">01</span><h2 data-t="about"></h2></header>
+      <div class="section__body about">
+        <div class="about__text" id="aboutText"></div>
+        <dl class="facts" id="aboutFacts"></dl>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <header class="section__head"><span class="num">02</span><h2 data-t="projects"></h2></header>
+      <ol class="section__body projects" id="projectList"></ol>
+    </section>
+
+    <section class="section wrap" id="skills">
+      <header class="section__head"><span class="num">03</span><h2 data-t="skills"></h2></header>
+      <dl class="section__body skills" id="skillList"></dl>
+    </section>
+
+    <section class="section wrap" id="experience">
+      <header class="section__head"><span class="num">04</span><h2 data-t="experience"></h2></header>
+      <div class="section__body">
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <section class="section wrap" id="recognition">
+      <header class="section__head"><span class="num">05</span><h2 data-t="recognition"></h2></header>
+      <div class="section__body">
+        <h3 class="sub sub--first" data-t="pubs"></h3>
+        <ul class="certs" id="pubList"></ul>
+        <h3 class="sub" data-t="awards"></h3>
+        <ul class="certs" id="awardList"></ul>
+      </div>
+    </section>
+
+    <section class="contact wrap" id="contact">
+      <p class="eyebrow"><span class="num">06</span> <span data-t="contact"></span></p>
+      <h2 id="contactHeadline"></h2>
+      <p class="lede" id="contactText"></p>
+      <a class="mail" id="contactMail"></a>
+      <ul class="socials" id="socials"></ul>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span id="footLeft"></span>
+    <a href="#top" data-t="backTop"></a>
+  </footer>
+
+  <noscript><p style="padding:2rem;text-align:center">Halaman ini memerlukan JavaScript. / This page needs JavaScript.</p></noscript>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
