@@ -252,6 +252,27 @@ h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; }
 .certs li { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px; padding: 16px 0; border-top: 1px solid var(--line); font-size: 16px; line-height: 1.45; }
 .certs li:last-child { border-bottom: 1px solid var(--line); }
 .muted { color: var(--muted); font-size: 14.5px; text-align: right; }
+.certs a, .certgroup a { transition: color 0.2s; }
+.certs a:hover, .certgroup a:hover { color: var(--accent); }
+.ext { font-size: 0.8em; margin-left: 6px; color: var(--muted); }
+.certs--top { border-top: 1px solid var(--ink); }
+.certs--top li:first-child { border-top: 0; }
+
+.allcerts { border-bottom: 1px solid var(--line); }
+.allcerts summary {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 18px 0; cursor: pointer; list-style: none;
+  font: 500 12.5px var(--mono); letter-spacing: 0.02em; color: var(--accent);
+}
+.allcerts summary::-webkit-details-marker { display: none; }
+.allcerts__icon { font-size: 18px; line-height: 1; transition: transform 0.3s; }
+.allcerts[open] .allcerts__icon { transform: rotate(45deg); }
+.certgroup { padding: 8px 0 28px; }
+.certgroup h3 { font: 600 15px var(--sans); padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.certgroup .count { font: 400 12.5px var(--mono); color: var(--muted); margin-left: 6px; }
+.certgroup ul { columns: 2; column-gap: 40px; margin-top: 8px; }
+.certgroup li { display: flex; justify-content: space-between; gap: 14px; padding: 6px 0; font-size: 14.5px; line-height: 1.4; break-inside: avoid; }
+.certgroup .muted { font-size: 12.5px; font-family: var(--mono); white-space: nowrap; padding-top: 2px; }
 
 /* --- Kontak --------------------------------------------------------------- */
 .contact {
@@ -304,6 +325,7 @@ h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; }
   .skills > div, .timeline li { grid-template-columns: 1fr; gap: 6px; }
   .stats div + div { padding-left: 14px; }
   .certs li { grid-template-columns: 1fr; gap: 2px; }
+  .certgroup ul { columns: 1; }
   .muted { text-align: left; }
   .arrow { display: none; }
 }
@@ -318,4 +340,5 @@ h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; }
   .nav, .ribbon, .hero__cta, .footer a { display: none; }
   .reveal { opacity: 1; transform: none; }
   .section__head { position: static; }
+  .allcerts > div { display: block; }
 }

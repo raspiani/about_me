@@ -236,11 +236,6 @@ window.PORTFOLIO = {
       year: "2021",
     },
     {
-      name: { id: "Machine Learning — Digital Talent Scholarship", en: "Machine Learning — Digital Talent Scholarship" },
-      issuer: { id: "Kementerian Komunikasi dan Informatika RI", en: "Ministry of Communication and Information Technology RI" },
-      year: "2019",
-    },
-    {
       name: { id: "Best Paper — analisis sentimen Commuter Line berbasis data Twitter", en: "Best Paper — sentiment analysis of Indonesian Commuter Line based on Twitter data" },
       issuer: "IC2IE",
       year: "2018",

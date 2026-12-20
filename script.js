@@ -10,7 +10,9 @@
     id: {
       about: "Tentang", projects: "Proyek pilihan", skills: "Keahlian",
       experience: "Pengalaman", recognition: "Publikasi & penghargaan", navRecognition: "Publikasi",
-      pubs: "Publikasi", awards: "Penghargaan & sertifikasi", contact: "Kontak",
+      pubs: "Publikasi", awards: "Penghargaan", contact: "Kontak",
+      certs: "Lisensi & sertifikasi", navCerts: "Sertifikasi", allCerts: "Lihat semua {n} sertifikasi",
+      validUntil: "berlaku s.d.", months: ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"],
       backTop: "Kembali ke atas ↑", seeProjects: "Lihat proyek", downloadCv: "Unduh CV",
       view: "Lihat proyek", basedIn: "Berbasis di",
       ribbon: "Isi halaman ini masih contoh — ganti dengan datamu di content.js",
@@ -21,7 +23,9 @@
     en: {
       about: "About", projects: "Selected projects", skills: "Skills",
       experience: "Experience", recognition: "Publications & awards", navRecognition: "Publications",
-      pubs: "Publications", awards: "Awards & certifications", contact: "Contact",
+      pubs: "Publications", awards: "Awards", contact: "Contact",
+      certs: "Licenses & certifications", navCerts: "Certifications", allCerts: "See all {n} certifications",
+      validUntil: "valid until", months: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
       backTop: "Back to top ↑", seeProjects: "See projects", downloadCv: "Download CV",
       view: "View project", basedIn: "Based in",
       ribbon: "This page still holds sample content — replace it with yours in content.js",
@@ -64,9 +68,9 @@
     ribbon.textContent = t.ribbon;
 
     $("brand").textContent = P.name;
-    $("navLinks").innerHTML = ["about", "projects", "skills", "experience", "recognition", "contact"]
+    $("navLinks").innerHTML = ["about", "projects", "skills", "experience", "recognition", "certs", "contact"]
       .map(function (k) {
-        return '<a href="#' + k + '">' + (k === "recognition" ? t.navRecognition : t[k]) + "</a>";
+        return '<a href="#' + k + '">' + ({ recognition: t.navRecognition, certs: t.navCerts }[k] || t[k]) + "</a>";
       }).join("");
 
     // Hero
@@ -143,6 +147,39 @@
       function (c) { return c.title; }, function (c) { return [c.venue, c.year]; });
     $("awardList").innerHTML = rows(P.awards,
       function (c) { return c.name; }, function (c) { return [c.issuer, c.year]; });
+
+    // Lisensi & sertifikasi (data di certifications.js)
+    var certs = window.CERTIFICATIONS || [];
+    function when(d) {
+      if (!d) return "";
+      var p = d.split("-");
+      return p[1] ? t.months[+p[1] - 1] + " " + p[0] : p[0];
+    }
+    function certName(c) {
+      return c.url
+        ? '<a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.name) +
+            '<span class="ext" aria-hidden="true">↗</span></a>'
+        : esc(c.name);
+    }
+    $("certFeatured").innerHTML = certs.filter(function (c) { return c.featured; }).map(function (c) {
+      return '<li class="reveal"><span>' + certName(c) + '</span><span class="muted">' + esc(c.issuer) +
+        " · " + when(c.date) + (c.expires ? " (" + t.validUntil + " " + when(c.expires) + ")" : "") +
+        "</span></li>";
+    }).join("");
+    var groups = [], byIssuer = {};
+    certs.forEach(function (c) {
+      if (!byIssuer[c.issuer]) { byIssuer[c.issuer] = []; groups.push(c.issuer); }
+      byIssuer[c.issuer].push(c);
+    });
+    groups.sort(function (a, b) { return byIssuer[b].length - byIssuer[a].length; });
+    $("certGroups").innerHTML = groups.map(function (g) {
+      return '<div class="certgroup"><h3>' + esc(g) + ' <span class="count">' + byIssuer[g].length + "</span></h3><ul>" +
+        byIssuer[g].map(function (c) {
+          return "<li><span>" + certName(c) + '</span><span class="muted">' + when(c.date) + "</span></li>";
+        }).join("") + "</ul></div>";
+    }).join("");
+    $("certAllLabel").textContent = t.allCerts.replace("{n}", certs.length);
+    $("certAll").hidden = !certs.length;
 
     // Kontak
     $("contactHeadline").textContent = L(P.contact.headline);
