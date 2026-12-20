@@ -104,6 +104,9 @@
     $("aboutText").innerHTML = P.about.paragraphs.map(function (p) {
       return "<p>" + esc(L(p)) + "</p>";
     }).join("");
+    var photo = $("aboutPhoto");
+    photo.hidden = !P.photo;
+    if (P.photo) { photo.src = P.photo; photo.alt = (lang === "id" ? "Foto " : "Photo of ") + P.name; }
     $("aboutFacts").innerHTML =
       P.about.facts.map(function (f) {
         var v = Array.isArray(f.v)
