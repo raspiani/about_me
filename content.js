@@ -15,7 +15,7 @@ window.PORTFOLIO = {
   role: { id: "Data Scientist", en: "Data Scientist" },
   location: { id: "Karawang, Jawa Barat", en: "Karawang, West Java, Indonesia" },
   email: "raspianiyani@gmail.com",
-  available: null, // mis. { id: "Terbuka untuk peluang baru", en: "Open to new opportunities" }
+  available: { id: "Terbuka untuk peluang baru", en: "Open to new opportunities" }, // isi null untuk menyembunyikan
 
   links: [
     { label: "GitHub", url: "https://github.com/Raspiani" },
@@ -142,7 +142,7 @@ window.PORTFOLIO = {
 
   experience: [
     {
-      period: { id: "Nov 2020 — Des 2026", en: "Nov 2020 — Dec 2026" },
+      period: { id: "Nov 2020 — Sekarang", en: "Nov 2020 — Present" },
       title: { id: "Data Scientist", en: "Data Scientist" },
       org: "Telkom Indonesia",
       desc: {
